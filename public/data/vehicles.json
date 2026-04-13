@@ -1,0 +1,845 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Tesla Model S Plaid",
+      "brand": "Tesla",
+      "price": 89990,
+      "rating": 4.9,
+      "category": "Sedan",
+      "thumbnail": "https://images.unsplash.com/photo-1617788138017-80ad42243c5d?auto=format&fit=crop&q=80&w=800",
+      "description": "The highest performing sedan ever built. 0-60 mph in 1.99s."
+    },
+    {
+      "id": 2,
+      "title": "Porsche 911 GT3",
+      "brand": "Porsche",
+      "price": 161100,
+      "rating": 5.0,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "description": "Pure racing technology for the road. Naturally aspirated 4.0L flat-six."
+    },
+    {
+      "id": 3,
+      "title": "BMW M4 Competition",
+      "brand": "BMW",
+      "price": 78600,
+      "rating": 4.7,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=800",
+      "description": "Aggressive design meets precision engineering. Built for the track."
+    },
+    {
+      "id": 4,
+      "title": "Range Rover SV",
+      "brand": "Land Rover",
+      "price": 201500,
+      "rating": 4.8,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&q=80&w=800",
+      "description": "The pinnacle of luxury SUVs. Exquisite craftsmanship and capability."
+    },
+    {
+      "id": 5,
+      "title": "Audi RS e-tron GT",
+      "brand": "Audi",
+      "price": 147100,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&q=80&w=800",
+      "description": "The future of grand touring. Stunning design with electric performance."
+    },
+    {
+      "id": 6,
+      "title": "Mercedes-AMG G 63",
+      "brand": "Mercedes",
+      "price": 179000,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&q=80&w=800",
+      "description": "Iconic presence with extreme power. A status symbol for any terrain."
+    },
+    {
+      "id": 7,
+      "title": "Lamborghini Hurac\u00e1n",
+      "brand": "Lamborghini",
+      "price": 248000,
+      "rating": 5.0,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=800",
+      "description": "Pure emotion and high-tech performance. The heart of a supercar."
+    },
+    {
+      "id": 8,
+      "title": "Ferrari Roma",
+      "brand": "Ferrari",
+      "price": 243360,
+      "rating": 5.0,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800",
+      "description": "Timeless elegance inspired by the 1950s. A masterpiece of Italian design."
+    },
+    {
+      "id": 9,
+      "title": "Ford Mustang Shelby",
+      "brand": "Ford",
+      "price": 79420,
+      "rating": 4.8,
+      "category": "Muscle",
+      "thumbnail": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&q=80&w=800",
+      "description": "The peak of American muscle. Supercharged performance with raw power."
+    },
+    {
+      "id": 10,
+      "title": "Jeep Wrangler Rubicon",
+      "brand": "Jeep",
+      "price": 82495,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate off-road machine. Take your adventure anywhere."
+    },
+    {
+      "id": 11,
+      "title": "Lucid Air Sapphire",
+      "brand": "Lucid",
+      "price": 249000,
+      "rating": 4.9,
+      "category": "Sedan",
+      "thumbnail": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "description": "Redefining luxury electric sedans. Unmatched range and speed."
+    },
+    {
+      "id": 12,
+      "title": "Rivian R1T",
+      "brand": "Rivian",
+      "price": 73000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1669023414166-a4cc7c0fe1f5?auto=format&fit=crop&q=80&w=800",
+      "description": "Electric truck for explorers. Quad-motor drive for any surface."
+    },
+    {
+      "id": 13,
+      "title": "McLaren 720S",
+      "brand": "McLaren",
+      "price": 310000,
+      "rating": 5.0,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1621135802920-133df287f89c?auto=format&fit=crop&q=80&w=800",
+      "description": "Innovation meets aerodynamics. A car that defies the laws of physics."
+    },
+    {
+      "id": 14,
+      "title": "Aston Martin DBS",
+      "brand": "Aston Martin",
+      "price": 330000,
+      "rating": 4.9,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&q=80&w=800",
+      "description": "Brute strength and breathtaking beauty. The ultimate GT car."
+    },
+    {
+      "id": 15,
+      "title": "Rolls-Royce Ghost",
+      "brand": "Rolls-Royce",
+      "price": 348000,
+      "rating": 5.0,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1631214500115-01bd7f0eeb41?auto=format&fit=crop&q=80&w=800",
+      "description": "The purest expression of luxury. Silent performance and unparalleled comfort."
+    },
+    {
+      "id": 16,
+      "title": "Bentley Continental GT",
+      "brand": "Bentley",
+      "price": 235000,
+      "rating": 4.9,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=800",
+      "description": "The perfect grand tourer. Exquisite detail with massive W12 power."
+    },
+    {
+      "id": 17,
+      "title": "Chevrolet Corvette Z06",
+      "brand": "Chevrolet",
+      "price": 105300,
+      "rating": 4.8,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=800",
+      "description": "Mid-engine supercar performance at a fraction of the cost. A track weapon."
+    },
+    {
+      "id": 18,
+      "title": "Lotus Emira",
+      "brand": "Lotus",
+      "price": 77000,
+      "rating": 4.7,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=800",
+      "description": "Lightweight, agile, and analog. The final gas-powered masterclass from Lotus."
+    },
+    {
+      "id": 19,
+      "title": "Maserati MC20",
+      "brand": "Maserati",
+      "price": 215000,
+      "rating": 4.8,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1617650728468-8581e439c864?auto=format&fit=crop&q=80&w=800",
+      "description": "A new era for Maserati. Groundbreaking Nettuno V6 engine technology."
+    },
+    {
+      "id": 20,
+      "title": "Alfa Romeo Giulia QV",
+      "brand": "Alfa Romeo",
+      "price": 81000,
+      "rating": 4.7,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1506469717960-433cebe3f181?auto=format&fit=crop&q=80&w=800",
+      "description": "Italian soul with Ferrari-derived power. The driver's luxury sedan."
+    },
+    {
+      "id": 21,
+      "title": "Toyota Supra Mk5",
+      "brand": "Toyota",
+      "price": 54000,
+      "rating": 4.6,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1617195920950-1145bf9a9c72?auto=format&fit=crop&q=80&w=800",
+      "description": "A legend reborn. Precision handling and impressive turbocharged performance."
+    },
+    {
+      "id": 22,
+      "title": "Nissan GT-R Nismo",
+      "brand": "Nissan",
+      "price": 210000,
+      "rating": 4.8,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1534093607318-f025413f49cb?auto=format&fit=crop&q=80&w=800",
+      "description": "Godzilla in its final form. Aerodynamics and engineering tuned to perfection."
+    },
+    {
+      "id": 23,
+      "title": "Jaguar F-Type R",
+      "brand": "Jaguar",
+      "price": 108000,
+      "rating": 4.7,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800",
+      "description": "Stunning looks and the best exhaust note in the industry. Pure V8 drama."
+    },
+    {
+      "id": 24,
+      "title": "Bugatti Chiron",
+      "brand": "Bugatti",
+      "price": 3000000,
+      "rating": 5.0,
+      "category": "Hyper",
+      "thumbnail": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate automotive achievement. Over 1,500 hp and a 300 mph legacy."
+    },
+    {
+      "id": 25,
+      "title": "Koenigsegg Jesko",
+      "brand": "Koenigsegg",
+      "price": 2800000,
+      "rating": 5.0,
+      "category": "Hyper",
+      "thumbnail": "https://images.unsplash.com/photo-1567818735868-e71b99932e29?auto=format&fit=crop&q=80&w=800",
+      "description": "Unprecedented innovation. The fastest track-oriented car ever designed."
+    },
+    {
+      "id": 26,
+      "title": "Pagani Huayra BC",
+      "brand": "Pagani",
+      "price": 2500000,
+      "rating": 5.0,
+      "category": "Hyper",
+      "thumbnail": "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&q=80&w=800",
+      "description": "An automotive piece of art. Meticulous detail and lightweight AMG V12 power."
+    },
+    {
+      "id": 27,
+      "title": "Volkswagen Golf R",
+      "brand": "Volkswagen",
+      "price": 45000,
+      "rating": 4.5,
+      "category": "Hot Hatch",
+      "thumbnail": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800",
+      "description": "The stealthy performance king. Daily usability with 315 hp and AWD."
+    },
+    {
+      "id": 28,
+      "title": "Honda Civic Type R",
+      "brand": "Honda",
+      "price": 43000,
+      "rating": 4.7,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1606148047410-0979e8be770b?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate front-wheel-drive machine. Surgeon-like precision on any road."
+    },
+    {
+      "id": 29,
+      "title": "Subaru WRX STI",
+      "brand": "Subaru",
+      "price": 38000,
+      "rating": 4.4,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1596708453009-84724e398150?auto=format&fit=crop&q=80&w=800",
+      "description": "Rally-bred performance. Iconic symmetrical AWD and a legacy of dirt racing."
+    },
+    {
+      "id": 30,
+      "title": "Mazda MX-5 Miata",
+      "brand": "Mazda",
+      "price": 28000,
+      "rating": 4.8,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800",
+      "description": "The world's best-selling roadster. Lightweight driving joy for everyone."
+    },
+    {
+      "id": 31,
+      "title": "Volvo V60 Polestar",
+      "brand": "Volvo",
+      "price": 70000,
+      "rating": 4.6,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1590362891175-37943f2bc88b?auto=format&fit=crop&q=80&w=800",
+      "description": "The high-performance wagon. Safe, fast, and incredibly well-designed."
+    },
+    {
+      "id": 32,
+      "title": "GMC Hummer EV",
+      "brand": "GMC",
+      "price": 110000,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1647462444634-192a5d9116a4?auto=format&fit=crop&q=80&w=800",
+      "description": "The supertruck of the future. CrabWalk capability and insane electric torque."
+    },
+    {
+      "id": 33,
+      "title": "Land Rover Defender",
+      "brand": "Land Rover",
+      "price": 55000,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1625231333333-6cf16fb2028d?auto=format&fit=crop&q=80&w=800",
+      "description": "Capable of anything. The modern reincarnation of an off-road legend."
+    },
+    {
+      "id": 34,
+      "title": "Lexus LC 500",
+      "brand": "Lexus",
+      "price": 98000,
+      "rating": 4.8,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800",
+      "description": "The most beautiful GT from Japan. Naturally aspirated V8 and impeccable interior."
+    },
+    {
+      "id": 35,
+      "title": "Genesis GV80",
+      "brand": "Genesis",
+      "price": 57000,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "description": "Redefining luxury value. Athletic elegance with a class-leading interior."
+    },
+    {
+      "id": 36,
+      "title": "Kia EV6 GT",
+      "brand": "Kia",
+      "price": 61000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1663959954704-5f502479e099?auto=format&fit=crop&q=80&w=800",
+      "description": "Shockingly fast. A high-performance electric crossover with 576 hp."
+    },
+    {
+      "id": 37,
+      "title": "Hyundai Ioniq 5 N",
+      "brand": "Hyundai",
+      "price": 66000,
+      "rating": 4.9,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1652349757659-19ec69146030?auto=format&fit=crop&q=80&w=800",
+      "description": "The electric N brand debut. Track-focused features with everyday convenience."
+    },
+    {
+      "id": 38,
+      "title": "Dodge Durango Hellcat",
+      "brand": "Dodge",
+      "price": 95000,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate family gearhead SUV. Supercharged 6.2L HEMI\u00ae V8."
+    },
+    {
+      "id": 39,
+      "title": "Cadillac CT5-V Blackwing",
+      "brand": "Cadillac",
+      "price": 93000,
+      "rating": 4.9,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1610419515024-aa94e803ca1d?auto=format&fit=crop&q=80&w=800",
+      "description": "The swan song of luxury gas sedans. Hand-built supercharged V8 and 6-speed manual."
+    },
+    {
+      "id": 40,
+      "title": "Mini John Cooper Works",
+      "brand": "Mini",
+      "price": 40000,
+      "rating": 4.6,
+      "category": "Sport",
+      "thumbnail": "https://images.unsplash.com/photo-1612140409544-77c86a3455a2?auto=format&fit=crop&q=80&w=800",
+      "description": "Go-kart handling refined. Pure fun in a small, punchy package."
+    },
+    {
+      "id": 41,
+      "title": "Volvo XC90 Recharge",
+      "brand": "Volvo",
+      "price": 71900,
+      "rating": 4.8,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1549399542-7ea3285c6511?auto=format&fit=crop&q=80&w=800",
+      "description": "The Swedish luxury SUV redefined with plug-in hybrid power."
+    },
+    {
+      "id": 42,
+      "title": "Polestar 2 NST",
+      "brand": "Polestar",
+      "price": 49900,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "description": "Minimalist Scandinavian design meets high-performance electric drive."
+    },
+    {
+      "id": 43,
+      "title": "Acura NSX Type S",
+      "brand": "Acura",
+      "price": 171400,
+      "rating": 4.9,
+      "category": "Hyper",
+      "thumbnail": "https://images.unsplash.com/photo-1600706432502-77a0e2e32770?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate supercar experience with hybrid-electric precision."
+    },
+    {
+      "id": 44,
+      "title": "Lexus RZ 450e",
+      "brand": "Lexus",
+      "price": 59650,
+      "rating": 4.5,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1616788494707-63a2cdca08a8?auto=format&fit=crop&q=80&w=800",
+      "description": "Lexus refinement enters the all-electric era with seamless power."
+    },
+    {
+      "id": 45,
+      "title": "Mazda CX-90",
+      "brand": "Mazda",
+      "price": 39595,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800",
+      "description": "A new level of Mazda luxury with inline-six engine performance."
+    },
+    {
+      "id": 46,
+      "title": "Infiniti QX80",
+      "brand": "Infiniti",
+      "price": 72700,
+      "rating": 4.4,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "description": "Commanding presence with a sophisticated, spacious interior."
+    },
+    {
+      "id": 47,
+      "title": "Genesis G90",
+      "brand": "Genesis",
+      "price": 88400,
+      "rating": 4.9,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "description": "The flagship sedan that challenges the definitions of luxury."
+    },
+    {
+      "id": 48,
+      "title": "Nissan Ariya",
+      "brand": "Nissan",
+      "price": 43190,
+      "rating": 4.6,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1534093607318-f025413f49cb?auto=format&fit=crop&q=80&w=800",
+      "description": "The next chapter in Nissan's electric journey with sleek design."
+    },
+    {
+      "id": 49,
+      "title": "Toyota Hilux GR Sport",
+      "brand": "Toyota",
+      "price": 52000,
+      "rating": 4.8,
+      "category": "Truck",
+      "thumbnail": "https://images.unsplash.com/photo-1623126759737-1dccf1ac9f62?auto=format&fit=crop&q=80&w=800",
+      "description": "Indestructible toughness meets Gazoo Racing performance."
+    },
+    {
+      "id": 50,
+      "title": "Ford Bronco Raptor",
+      "brand": "Ford",
+      "price": 86580,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&q=80&w=800",
+      "description": "Extreme desert racing capability in a street-legal 4x4 icon."
+    },
+    {
+      "id": 51,
+      "title": "GMC Sierra Denali Ultimate",
+      "brand": "GMC",
+      "price": 82200,
+      "rating": 4.7,
+      "category": "Truck",
+      "thumbnail": "https://images.unsplash.com/photo-1594060203006-258169992561?auto=format&fit=crop&q=80&w=800",
+      "description": "The most advanced and luxurious pickup in its class."
+    },
+    {
+      "id": 52,
+      "title": "RAM 1500 TRX",
+      "brand": "RAM",
+      "price": 84555,
+      "rating": 4.9,
+      "category": "Truck",
+      "thumbnail": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800",
+      "description": "The apex predator of the truck world with a supercharged V8."
+    },
+    {
+      "id": 53,
+      "title": "Rivian R1S",
+      "brand": "Rivian",
+      "price": 78000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1669023414166-a4cc7c0fe1f5?auto=format&fit=crop&q=80&w=800",
+      "description": "The versatile electric SUV built for exploration and off-road."
+    },
+    {
+      "id": 54,
+      "title": "Tesla Cybertruck",
+      "brand": "Tesla",
+      "price": 79990,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1617788138017-80ad42243c5d?auto=format&fit=crop&q=80&w=800",
+      "description": "The futuristic, stainless-steel exoskeleton electric pickup."
+    },
+    {
+      "id": 55,
+      "title": "Hummer EV SUV",
+      "brand": "Hummer",
+      "price": 105000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1594060203006-258169992561?auto=format&fit=crop&q=80&w=800",
+      "description": "Unstoppable electric capability with impressive torque and range."
+    },
+    {
+      "id": 56,
+      "title": "Cadillac Escalade-V",
+      "brand": "Cadillac",
+      "price": 149695,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1610419515024-aa94e803ca1d?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate luxury SUV powered by a hand-built supercharged engine."
+    },
+    {
+      "id": 57,
+      "title": "Lincoln Navigator Black Label",
+      "brand": "Lincoln",
+      "price": 109255,
+      "rating": 4.7,
+      "category": "Luxury",
+      "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "description": "The sanctuary on wheels with unparalleled interior comfort."
+    },
+    {
+      "id": 58,
+      "title": "Bentley Bentayga Speed",
+      "brand": "Bentley",
+      "price": 263000,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=800",
+      "description": "The fastest and most refined luxury SUV in existence."
+    },
+    {
+      "id": 59,
+      "title": "Rolls-Royce Cullinan",
+      "brand": "Rolls-Royce",
+      "price": 355000,
+      "rating": 5.0,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1631214500115-01bd7f0eeb41?auto=format&fit=crop&q=80&w=800",
+      "description": "The absolute pinnacle of all-terrain luxury travel."
+    },
+    {
+      "id": 60,
+      "title": "Lamborghini Urus Performante",
+      "brand": "Lamborghini",
+      "price": 260676,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&q=80&w=800",
+      "description": "Super sports car soul with the versatility of an SUV."
+    },
+    {
+      "id": 61,
+      "title": "Ferrari Purosangue",
+      "brand": "Ferrari",
+      "price": 398350,
+      "rating": 5.0,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1592198084033-aade902d1aae?auto=format&fit=crop&q=80&w=800",
+      "description": "The first four-door, four-seater Ferrari with a roaring V12."
+    },
+    {
+      "id": 62,
+      "title": "Aston Martin DBX707",
+      "brand": "Aston Martin",
+      "price": 236000,
+      "rating": 4.9,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&q=80&w=800",
+      "description": "The world's most powerful luxury SUV with raw performance."
+    },
+    {
+      "id": 63,
+      "title": "Maserati Levante Trofeo",
+      "brand": "Maserati",
+      "price": 160000,
+      "rating": 4.7,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1617650728468-8581e439c864?auto=format&fit=crop&q=80&w=800",
+      "description": "Italian racing heritage blended into a high-performance SUV."
+    },
+    {
+      "id": 64,
+      "title": "Alfa Romeo Stelvio QV",
+      "brand": "Alfa Romeo",
+      "price": 87000,
+      "rating": 4.8,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1506469717960-433cebe3f181?auto=format&fit=crop&q=80&w=800",
+      "description": "A high-performance SUV with the soul of a sports car."
+    },
+    {
+      "id": 65,
+      "title": "Range Rover Sport SV",
+      "brand": "Land Rover",
+      "price": 180300,
+      "rating": 4.8,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&q=80&w=800",
+      "description": "Dynamic driving luxury with incredible engine soundtrack."
+    },
+    {
+      "id": 66,
+      "title": "BMW XM",
+      "brand": "BMW",
+      "price": 159000,
+      "rating": 4.6,
+      "category": "SUV",
+      "thumbnail": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&q=80&w=800",
+      "description": "The first high-performance hybrid with M-specific engineering."
+    },
+    {
+      "id": 67,
+      "title": "Audi RS Q8",
+      "brand": "Audi",
+      "price": 125000,
+      "rating": 4.8,
+      "category": "Performance",
+      "thumbnail": "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&q=80&w=800",
+      "description": "The ultimate expression of Audi performance in an SUV form."
+    },
+    {
+      "id": 68,
+      "title": "Mercedes-Benz EQS SUV",
+      "brand": "Mercedes",
+      "price": 104400,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&q=80&w=800",
+      "description": "Luxury travel in the electric age for up to seven passengers."
+    },
+    {
+      "id": 69,
+      "title": "Tesla Model Y Performance",
+      "brand": "Tesla",
+      "price": 54490,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1617788138017-80ad42243c5d?auto=format&fit=crop&q=80&w=800",
+      "description": "The versatile SUV with sports car performance and range."
+    },
+    {
+      "id": 70,
+      "title": "Genesis GV60",
+      "brand": "Genesis",
+      "price": 59290,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=800",
+      "description": "The bold first step into the all-electric SUV luxury world."
+    },
+    {
+      "id": 71,
+      "title": "Kia EV9",
+      "brand": "Kia",
+      "price": 54900,
+      "rating": 4.9,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1652349757659-19ec69146030?auto=format&fit=crop&q=80&w=800",
+      "description": "The futuristic three-row electric SUV making a statement."
+    },
+    {
+      "id": 72,
+      "title": "Hyundai Ioniq 6",
+      "brand": "Hyundai",
+      "price": 42450,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1657279314488-75c13b2c34cb?auto=format&fit=crop&q=80&w=800",
+      "description": "The streamlined electric sedan with impressive aerodynamics."
+    },
+    {
+      "id": 73,
+      "title": "Toyota bZ4X",
+      "brand": "Toyota",
+      "price": 42000,
+      "rating": 4.4,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1600706432502-77a0e2e32770?auto=format&fit=crop&q=80&w=800",
+      "description": "Toyota's zero-emission adventure SUV with reliable AWD."
+    },
+    {
+      "id": 74,
+      "title": "Honda Prologue",
+      "brand": "Honda",
+      "price": 47400,
+      "rating": 4.5,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1623126759737-1dccf1ac9f62?auto=format&fit=crop&q=80&w=800",
+      "description": "Modern electric performance meet everyday Honda versatility."
+    },
+    {
+      "id": 75,
+      "title": "Subaru Solterra",
+      "brand": "Subaru",
+      "price": 44995,
+      "rating": 4.4,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1601633513233-03061214873c?auto=format&fit=crop&q=80&w=800",
+      "description": "The rugged all-electric SUV with symmetrical AWD heritage."
+    },
+    {
+      "id": 76,
+      "title": "Volkswagen ID. Buzz",
+      "brand": "Volkswagen",
+      "price": 59000,
+      "rating": 4.9,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&q=80&w=800",
+      "description": "The return of the iconic bus, now fully electric and smart."
+    },
+    {
+      "id": 77,
+      "title": "Mini Cooper SE",
+      "brand": "Mini",
+      "price": 30900,
+      "rating": 4.6,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1610419515024-aa94e803ca1d?auto=format&fit=crop&q=80&w=800",
+      "description": "The classic go-kart feel now with zero-emission electric drive."
+    },
+    {
+      "id": 78,
+      "title": "Fiat 500e",
+      "brand": "Fiat",
+      "price": 32500,
+      "rating": 4.7,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1610419515024-aa94e803ca1d?auto=format&fit=crop&q=80&w=800",
+      "description": "Timeless Italian style in a compact electric city car."
+    },
+    {
+      "id": 79,
+      "title": "Jeep Recon",
+      "brand": "Jeep",
+      "price": 60000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=800",
+      "description": "Open-air freedom meets the future of all-electric off-roading."
+    },
+    {
+      "id": 80,
+      "title": "Dodge Charger Daytona SRT",
+      "brand": "Dodge",
+      "price": 60000,
+      "rating": 4.8,
+      "category": "Electric",
+      "thumbnail": "https://images.unsplash.com/photo-1542362567-b05261b6ec75?auto=format&fit=crop&q=80&w=800",
+      "description": "The future of muscle is electric. Sound and speed combined."
+    },
+    {
+      "id": 81,
+      "title": "Jaguar E-Type Series 1",
+      "brand": "Jaguar",
+      "price": 145000,
+      "rating": 5.0,
+      "category": "Classic",
+      "thumbnail": "https://images.unsplash.com/photo-1594731802114-19069d58be45?auto=format&fit=crop&q=80&w=800",
+      "description": "Often called the most beautiful car ever made."
+    },
+    {
+      "id": 82,
+      "title": "Porsche 356 Speedster",
+      "brand": "Porsche",
+      "price": 280000,
+      "rating": 4.9,
+      "category": "Classic",
+      "thumbnail": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800",
+      "description": "Pure driving minimalism from the 1950s."
+    },
+    {
+      "id": 83,
+      "title": "Mercedes-Benz 300SL",
+      "brand": "Mercedes",
+      "price": 1500000,
+      "rating": 5.0,
+      "category": "Classic",
+      "thumbnail": "https://images.unsplash.com/photo-1520031441872-265e4ff70366?auto=format&fit=crop&q=80&w=800",
+      "description": "The legendary Gullwing. A masterpiece of post-war engineering."
+    },
+    {
+      "id": 84,
+      "title": "Ford Mustang Fastback",
+      "brand": "Ford",
+      "price": 65000,
+      "rating": 4.8,
+      "category": "Classic",
+      "thumbnail": "https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&q=80&w=800",
+      "description": "The definitive American muscle classic from 1967."
+    }
+  ],
+  "total": 80
+}
